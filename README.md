@@ -4,11 +4,10 @@ Computer science student from Assam, India. Currently building data engineering 
 
 ## Selected projects
 
+- **[GRIDLOCK](https://github.com/HarukiDhruv/GridLock)** — Real-time urban logistics simulator on the real road geography of Guwahati. Python dispatch engine, FastAPI WebSocket, MapLibre live map, scenario disruptions (road closure, monsoon, dinner rush, rider shortage), network analytics and seeded replay. [Live simulation](https://gridlock-yjbo.onrender.com/)
 - [E-commerce Data Pipeline](https://github.com/HarukiDhruv/ecommerce-data-pipeline) — Python ETL, PostgreSQL warehouse, validation, analytics and pipeline tests.
-- [SQL Projects](https://github.com/HarukiDhruv/sql-projects) — Relational database design, reproducible SQL datasets and validation queries.
 - [Sway](https://github.com/HarukiDhruv/sway) — Local-network file transfer between iPhone and Windows with streaming and integrity checks.
 - [PyOut](https://github.com/HarukiDhruv/PyOut-VsCode-Extension) — VS Code extension for inline Python output, built with Ujwal Thakur.
-- [Go User Authentication API](https://github.com/HarukiDhruv/go-user-auth-api) — Gin, PostgreSQL, bcrypt and JWT.
 
 ## Open source
 
